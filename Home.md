@@ -2,7 +2,7 @@
 
 ## Token Engineering Process Outline
 
-1. Discovery
+### 1. Discovery
 
 * Designing System Goals
   1. Design Objective
@@ -30,10 +30,10 @@
 * Definitions
   (...)
 
-2. Design 
+### 2. Design 
   (...)
 
-3. Deployment
+### 3. Deployment
   (...)
 ![TE Process](https://github.com/krowtaergeht/Reputation-Weighted-Voting/assets/107159153/e25d9bff-9904-468c-86f9-befde12e5ac6)
 
